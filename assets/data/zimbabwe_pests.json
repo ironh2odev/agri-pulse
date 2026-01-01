@@ -1,0 +1,76 @@
+{
+  "pests": [
+    {
+      "pestId": "fall_armyworm",
+      "name": "Fall Armyworm",
+      "scientificName": "Spodoptera frugiperda",
+      "description": "A destructive pest that feeds on maize and other crops. Larvae create characteristic damage patterns on leaves with irregular holes and 'windowpane' feeding. Look for masses of tan or brown eggs on lower leaf surfaces.",
+      "impactLevel": "high",
+      "controlGuidance": "Scout fields regularly, especially during early growth stages. Apply biological controls like Bacillus thuringiensis (Bt) or use registered chemical insecticides. Practice crop rotation and remove crop residues. Plant early to avoid peak pest periods. Consider using pheromone traps for monitoring.",
+      "cropTypes": ["Maize", "Sorghum", "Millet", "Rice", "Cotton"]
+    },
+    {
+      "pestId": "stalk_borer",
+      "name": "Maize Stalk Borer",
+      "scientificName": "Busseola fusca",
+      "description": "Larvae bore into maize stems causing 'dead heart' symptoms in young plants and stem breakage in older plants. Look for small holes in stems with sawdust-like frass.",
+      "impactLevel": "high",
+      "controlGuidance": "Plant early to avoid peak pest periods. Use resistant or tolerant varieties. Apply granular insecticides at whorl stage (2-3 weeks after emergence). Practice field sanitation by destroying crop residues. Consider push-pull technology with companion planting.",
+      "cropTypes": ["Maize", "Sorghum", "Sugarcane"]
+    },
+    {
+      "pestId": "aphids",
+      "name": "Aphids",
+      "scientificName": "Aphis spp.",
+      "description": "Small soft-bodied sap-sucking insects that transmit viral diseases and produce honeydew. Often found in colonies on young shoots and undersides of leaves. Can cause leaf curling and stunted growth.",
+      "impactLevel": "medium",
+      "controlGuidance": "Encourage natural predators like ladybirds and lacewings. Use neem-based sprays or insecticidal soaps for light infestations. Apply systemic insecticides only if populations are severe. Remove heavily infested plants. Avoid excessive nitrogen fertilization.",
+      "cropTypes": ["Maize", "Vegetables", "Legumes", "Cotton", "Tobacco"]
+    },
+    {
+      "pestId": "cutworm",
+      "name": "Cutworms",
+      "scientificName": "Agrotis spp.",
+      "description": "Nocturnal caterpillars that cut seedlings at ground level, causing sudden plant death. They hide in soil during the day and feed at night. Look for cut plants near soil surface.",
+      "impactLevel": "medium",
+      "controlGuidance": "Remove weeds and crop residues before planting. Use poison baits or soil-applied insecticides at planting. Protect seedlings with collars made from cardboard or plastic. Hand-pick caterpillars at night. Plow fields to expose larvae to predators.",
+      "cropTypes": ["Maize", "Vegetables", "Cotton", "Tobacco", "Beans"]
+    },
+    {
+      "pestId": "whitefly",
+      "name": "Whitefly",
+      "scientificName": "Bemisia tabaci",
+      "description": "Small white flying insects that damage crops by feeding and transmitting viruses. Adults fly up when plants are disturbed. Nymphs are scale-like and found on undersides of leaves. Produces honeydew leading to sooty mold.",
+      "impactLevel": "medium",
+      "controlGuidance": "Use yellow sticky traps for monitoring and mass trapping. Apply neem oil or insecticidal soap. Use reflective mulches to repel adults. Plant trap crops like mustard. Remove and destroy heavily infested leaves. Use systemic insecticides only when necessary.",
+      "cropTypes": ["Tomatoes", "Cotton", "Vegetables", "Tobacco", "Cassava"]
+    },
+    {
+      "pestId": "cotton_bollworm",
+      "name": "Cotton Bollworm",
+      "scientificName": "Helicoverpa armigera",
+      "description": "Major pest that attacks flowers, buds, and fruits. Larvae bore into cotton bolls, tomato fruits, and maize cobs. Very destructive and can develop resistance to insecticides.",
+      "impactLevel": "high",
+      "controlGuidance": "Monitor regularly using pheromone traps and visual inspection. Apply Bt-based products or selective insecticides when larvae are small. Use resistant varieties where available. Practice crop rotation. Release egg parasitoids like Trichogramma. Destroy crop residues after harvest.",
+      "cropTypes": ["Cotton", "Tomatoes", "Maize", "Chickpea", "Sorghum"]
+    },
+    {
+      "pestId": "red_spider_mite",
+      "name": "Red Spider Mite",
+      "scientificName": "Tetranychus urticae",
+      "description": "Tiny spider-like pests that suck sap from leaves, causing yellowing and bronzing. Fine webbing visible on heavily infested plants. Thrive in hot, dry conditions.",
+      "impactLevel": "medium",
+      "controlGuidance": "Maintain adequate soil moisture and humidity. Use overhead irrigation to disrupt mites. Apply acaricides or miticides. Encourage predatory mites. Use neem oil or sulfur-based products. Avoid broad-spectrum insecticides that kill natural enemies.",
+      "cropTypes": ["Beans", "Cotton", "Tomatoes", "Cucurbits", "Tobacco"]
+    },
+    {
+      "pestId": "termites",
+      "name": "Termites",
+      "scientificName": "Various species",
+      "description": "Soil-dwelling insects that attack plant roots, stems, and seeds. Cause wilting and plant death. Particularly problematic during dry spells and in soils with crop residues.",
+      "impactLevel": "medium",
+      "controlGuidance": "Remove crop residues or incorporate them well into soil. Apply soil insecticides at planting. Treat seeds with insecticide. Improve soil organic matter. Use resistant varieties. Maintain good soil moisture. Consider using termite-repellent companion plants.",
+      "cropTypes": ["Maize", "Sorghum", "Groundnuts", "Cassava", "Beans"]
+    }
+  ]
+}
